@@ -1,5 +1,5 @@
 # Documentation
 
-Certification study guides and related learning artifacts are organized by certification year.
+General documentation for the repository is collected here. Certification-year resources live at the repository root.
 
-- [Certifications 2027](certifications-2027/README.md)
+- [Certifications 2027](../certifications-2027/README.md)
