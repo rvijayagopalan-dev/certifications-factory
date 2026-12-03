@@ -1,0 +1,63 @@
+{
+  "version": "1.0",
+  "alignedUmfHco": "3.4",
+  "families": [
+    "Cognitive",
+    "AI & Digital",
+    "Social",
+    "Adaptive",
+    "Ethical",
+    "Ecological",
+    "Strategic",
+    "Operational"
+  ],
+  "mappingFields": [
+    "certification",
+    "issuer",
+    "exam_version",
+    "validity_date",
+    "geography",
+    "skills",
+    "proficiency",
+    "evidence_type",
+    "official_source",
+    "last_verified"
+  ],
+  "pathway": [
+    "baseline_assessment",
+    "gap_analysis",
+    "issuer_aligned_study",
+    "hands_on_lab",
+    "practice_assessment",
+    "exam",
+    "portfolio_evidence",
+    "renewal"
+  ],
+  "sampleMappings": [
+    {
+      "certification": "Cloud / AI certification pathway",
+      "issuer": "Verify with official issuer",
+      "skills": [
+        "AI literacy",
+        "cloud architecture",
+        "security"
+      ],
+      "status": "illustrative; not issuer-verified"
+    },
+    {
+      "certification": "Cybersecurity certification pathway",
+      "issuer": "Verify with official issuer",
+      "skills": [
+        "cybersecurity",
+        "risk reasoning",
+        "governance"
+      ],
+      "status": "illustrative; not issuer-verified"
+    }
+  ],
+  "governance": {
+    "issuerVerificationRequired": true,
+    "examVersionRequired": true,
+    "certificationDoesNotEqualJobCompetence": true
+  }
+}
