@@ -18,3 +18,12 @@ certifications-2027/
 docs/
 └── README.md
 ```
+
+
+## V1.1 — Future Skills & Certification Alignment
+
+- [Architecture / curriculum specification](docs/future-skills-certification-alignment-v1-1.md)
+- [Machine-readable capability model](data/future-skills-certification-map-v1.json)
+- [Interactive HTML demonstrator](demo/future-skills-certification-explorer-v1-1.html)
+
+This is a versioned reference model and client-side demonstrator. Illustrative mappings are not live forecasts, accredited assessments or production services.
